@@ -1,4 +1,4 @@
-'* At the time of writing Gargul only supports the importing of soft-reserves made via [https://softres.it/](https://softres.it/)
+At the time of writing Gargul only supports the importing of soft-reserves made via [https://softres.it/](https://softres.it/)
 
 Open your soft-reserve page and click the "Copy Weakaura Data" button:
 
