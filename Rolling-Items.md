@@ -15,6 +15,6 @@ You can use one of the following slash commands:
 **_/gl ro_**  
 
 **3. Drag & Drop or type item into item box**  
-The last option is to drag and drop an item into the masterloot window's item editbox or type it there directly (1. in the image below)
+The last option is to drag and drop an item into the masterloot window's item editbox or type it there directly (number 1 in the image below)
 
 ![Master Looter UI](https://user-images.githubusercontent.com/4224975/112051721-977c0a80-8b52-11eb-8c56-b4517a3aa216.png)
