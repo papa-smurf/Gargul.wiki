@@ -32,3 +32,7 @@ Down below you can see the RollOff window accompanied with numbers on all points
 **10.** With this checkbox enabled the RollOff window will close automatically once you press "Start" (number 2)  
 
 ![Master Looter UI](https://user-images.githubusercontent.com/4224975/112051721-977c0a80-8b52-11eb-8c56-b4517a3aa216.png)
+
+## What do my raiders see when I roll out an item?
+The first thing your raiders are greeted with is a raid warning or party message:  
+![Raid Warning](https://user-images.githubusercontent.com/4224975/112052084-f9d50b00-8b52-11eb-9d78-e4ff8108e440.png)
