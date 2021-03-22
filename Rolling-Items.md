@@ -10,9 +10,9 @@ Alternatively you can use a slash command followed by the item link (shift click
 ![Item Roll Slash Command](https://user-images.githubusercontent.com/4224975/112052084-f9d50b00-8b52-11eb-9d78-e4ff8108e440.png)  
 
 You can use one of the following slash commands:  
-**_/gl rolloff_**
-**_/gl roll_**
-**_/gl ro_**
+**_/gl rolloff_**  
+**_/gl roll_**  
+**_/gl ro_**  
 
 **3. Drag & Drop or type item into item box**
 The last option is to drag and drop an item into the masterloot window's item editbox or type it there directly (1. in the image below)
