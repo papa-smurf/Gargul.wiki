@@ -1,3 +1,4 @@
+## Basics and settings
 By default Gargul posts loot drops with soft-reserves (if any) to the raid or party chat whenever the master looter loots a fresh corpse.
 
 This behavior can be altered in Gargul's settings which can be opened by one of the following slash commands:  
@@ -12,3 +13,5 @@ _**/gl co**_
 You can completely disable this feature by unchecking the "Announce loot to chat" option. You can also define the minimum required quality for items to be announced in chat through the "Minimum announce quality" setting.
 
 Last but not least you can opt out of posting who soft-reserved what to the chat by unchecking the "Include soft reserves in loot announcement" setting.
+
+## What do raiders see?
