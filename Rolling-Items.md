@@ -33,7 +33,7 @@ Down below you can see the RollOff window accompanied with numbers on all points
 
 ![Master Looter UI](https://user-images.githubusercontent.com/4224975/112058368-cdbd8800-8b5a-11eb-9515-49363aedcbb4.png)
 
-## What do my raiders see when I roll out an item?
+## What do raiders see when I roll out an item?
 The first thing your raiders are greeted with is a raid warning or party message:  
 
 ![Raid Warning](https://user-images.githubusercontent.com/4224975/112057609-cd70bd00-8b59-11eb-929f-d2e1611eb3d6.png)  
@@ -41,3 +41,12 @@ The first thing your raiders are greeted with is a raid warning or party message
 Players who have Gargul installed will also be greeted with a small, non-intrusive, roll widget that allows the to easily so what's currently being rolled out:
 
 ![Roll Widget](https://user-images.githubusercontent.com/4224975/112058041-5be53e80-8b5a-11eb-9836-c625813e6063.png)
+
+## What's that extra button I see as a masterlooter?
+Whenever you as a masterlooter start a RollOff and then decide to close the RollOff window, or have the "Close this window when roll starts" setting (number 10) enabled, then an additional button will show up that shows the icon of the item you're currently rolling out. Clicking this button will reopen the rolling window, making it very easy to hand out loot "on the go".  
+
+![Quick Reopen Window](https://user-images.githubusercontent.com/4224975/112059627-5b4da780-8b5c-11eb-8f23-b53c8c6682f3.png)
+
+## General questions
+**1.** Can I safely close the RollOff window after clicking start? Yes
+**2.** Does everyone in the raid need the addon for me to be able to use this? No
