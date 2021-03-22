@@ -1,6 +1,6 @@
 So you showed a boss who's boss, congrats, now it's time to share the spoils of war!
 
-You can start rolling out an item in multiple ways:
+## You can start rolling out an item in multiple ways:
 
 **1. Alt-Clicking on an item**
 The most common and easiest way to start rolling out items is to simply hold your alt button and left click an item in your inventory or a corpse's loot window.
