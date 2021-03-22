@@ -1,5 +1,5 @@
 ## Master Looting
-Importing Soft-Reserves
+[Importing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)
 Announcing Loot in Chat
 Rolling Items
 Setting up PackMules
