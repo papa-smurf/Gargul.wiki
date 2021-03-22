@@ -1,7 +1,7 @@
 ## Master Looting
 [Importing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)  
 [Announcing Loot in Chat](https://github.com/papa-smurf/Gargul/wiki/Announcing-Loot-in-Chat)  
-Rolling Items  
+[Rolling Items](https://github.com/papa-smurf/Gargul/wiki/Rolling-Items)  
 Setting up PackMules  
 Setting up item priorities  
 
