@@ -20,3 +20,7 @@ If you as a masterlooter have everything enabled (default behavior), then lootin
 
 If you start a [RollOff](https://github.com/papa-smurf/Gargul/wiki/Rolling-Items) for a soft-reserved item then your raiders will see the following raid warning accompanied with a raid message:  
 ![Raid Message](https://user-images.githubusercontent.com/4224975/112061372-b2547c00-8b5e-11eb-86ce-d5e0c0e8f797.png)
+  
+If raiders have Gargul installed then they'll be greeted by a rolling widget as well:
+
+![Bidding Widget](https://user-images.githubusercontent.com/4224975/112064110-bedad380-8b62-11eb-9b91-54b43b26bd76.png)
