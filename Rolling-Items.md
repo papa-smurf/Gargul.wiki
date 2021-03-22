@@ -35,4 +35,4 @@ Down below you can see the RollOff window accompanied with numbers on all points
 
 ## What do my raiders see when I roll out an item?
 The first thing your raiders are greeted with is a raid warning or party message:  
-![Raid Warning](https://user-images.githubusercontent.com/4224975/112052084-f9d50b00-8b52-11eb-9d78-e4ff8108e440.png)
+![Raid Warning](https://user-images.githubusercontent.com/4224975/112057609-cd70bd00-8b59-11eb-929f-d2e1611eb3d6.png)
