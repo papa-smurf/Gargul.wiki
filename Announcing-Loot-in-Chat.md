@@ -17,5 +17,5 @@ Last but not least you can opt out of posting who soft-reserved what to the chat
 ## What do raiders see?
 If you as a masterlooter have everything enabled (default behavior), then looting a corpse with soft-reserved items will result in the following message:
 
-If you start a RollOff () for a soft-reserved item then your raiders will see the following:
+If you start a RollOff (see [https://github.com/papa-smurf/Gargul/wiki/Rolling-Items](Rolling Items)) for a soft-reserved item then your raiders will see the following:
 ![Raid Message](https://user-images.githubusercontent.com/4224975/112061372-b2547c00-8b5e-11eb-86ce-d5e0c0e8f797.png)
