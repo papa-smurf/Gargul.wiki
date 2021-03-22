@@ -36,4 +36,8 @@ Down below you can see the RollOff window accompanied with numbers on all points
 ## What do my raiders see when I roll out an item?
 The first thing your raiders are greeted with is a raid warning or party message:  
 
-![Raid Warning](https://user-images.githubusercontent.com/4224975/112057609-cd70bd00-8b59-11eb-929f-d2e1611eb3d6.png)
+![Raid Warning](https://user-images.githubusercontent.com/4224975/112057609-cd70bd00-8b59-11eb-929f-d2e1611eb3d6.png)  
+  
+Players who have Gargul installed will also be greeted with a small, non-intrusive, roll widget that allows the to easily so what's currently being rolled out:
+
+![Roll Widget](https://user-images.githubusercontent.com/4224975/112058041-5be53e80-8b5a-11eb-9836-c625813e6063.png)
