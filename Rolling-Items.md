@@ -21,11 +21,11 @@ The last option is to drag and drop an item into the masterloot window's item ed
 Down below you can see the RollOff window accompanied with numbers on all points of interests. Here's a list of what's what:  
   
 **1.** This edit box holds the itemlink of the item you're rolling off. The icon to the left of it is updated automatically  
-**2.** This button starts the RollOff at which point all your raiders can start rolling
-**3.** This button stops the current RollOff. New rolls are lo longer tracked at this point
-**4.** This edit box holds a note you can add to the RollOff. Some examples are MS/OS or maybe even an item's priority.
-**5.** In this edit box you can define how much time your raiders should be allowed to roll on the item
-**6.** This button clears the RollOff window. This might be useful to clear up all of its content if you don't plan on awarding the item
+**2.** This button starts the RollOff at which point all your raiders can start rolling  
+**3.** This button stops the current RollOff. New rolls are lo longer tracked at this point  
+**4.** This edit box holds a note you can add to the RollOff. Some examples are MS/OS or maybe even an item's priority  
+**5.** In this edit box you can define how much time your raiders should be allowed to roll on the item  
+**6.** This button clears the RollOff window. This might be useful to clear up all of its content if you don't plan on awarding the item  
 **7.** 
 
 ![Master Looter UI](https://user-images.githubusercontent.com/4224975/112051721-977c0a80-8b52-11eb-8c56-b4517a3aa216.png)
