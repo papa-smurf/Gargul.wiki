@@ -26,6 +26,8 @@ Down below you can see the RollOff window accompanied with numbers on all points
 **4.** This edit box holds a note you can add to the RollOff. Some examples are MS/OS or maybe even an item's priority  
 **5.** In this edit box you can define how much time your raiders should be allowed to roll on the item  
 **6.** This button clears the RollOff window. This might be useful to clear up all of its content if you don't plan on awarding the item  
-**7.** 
+**7.** After your raiders have rolled you can select one of the rolls in the roll window (number 8) and click this button to award the item
+**8.** This is the window that holds all of the rolls that came in while the RollOff was in progress
+**9.** Here you see all rolls. Whenever a roll is suffixed by a number in square brackets (e.g. [2] ) then that means that it was not this person's first roll. 2 means that this was his second roll, 3 means third etc.
 
 ![Master Looter UI](https://user-images.githubusercontent.com/4224975/112051721-977c0a80-8b52-11eb-8c56-b4517a3aa216.png)
