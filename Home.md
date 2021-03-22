@@ -1,15 +1,15 @@
 ## Master Looting
-[Importing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)
-Announcing Loot in Chat
-Rolling Items
-Setting up PackMules
-Setting up item priorities
+[Importing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)  
+Announcing Loot in Chat  
+Rolling Items  
+Setting up PackMules  
+Setting up item priorities  
 
-## Raid Leading
-Sorting Groups
-Checking Buffs
-Checking Items
+## Raid Leading  
+Sorting Groups  
+Checking Buffs  
+Checking Items  
 
-## Miscellaneous
-Checking addon versions
+## Miscellaneous  
+Checking addon versions  
 Settings
