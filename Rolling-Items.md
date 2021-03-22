@@ -48,9 +48,9 @@ Whenever you as a masterlooter start a RollOff and then decide to close the Roll
 ![Quick Reopen Window](https://user-images.githubusercontent.com/4224975/112059627-5b4da780-8b5c-11eb-8f23-b53c8c6682f3.png)
 
 ## General notes
-**1.** You can safely close the RollOff window after starting a RollOff
-**2.** Only you as a masterlooter have to install the addon, it's optional (but very helpful) for your raiders
-**3.** You can freely move the three elements described here (RollOff window, roller widget and reopen button). Their positions will be remembered.
-**4.** Raiders can right-click the roller widget to hide it if they're not interested in the item or disable it completely in Gargul's settings:
+**1.** You can safely close the RollOff window after starting a RollOff  
+**2.** Only you as a masterlooter have to install the addon, it's optional (but very helpful) for your raiders  
+**3.** You can freely move the three elements described here (RollOff window, roller widget and reopen button). Their positions will be remembered  
+**4.** Raiders can right-click the roller widget to hide it if they're not interested in the item or disable it completely in Gargul's settings:  
 
 ![Gargul Roll Window Setting](https://user-images.githubusercontent.com/4224975/112060078-fe062600-8b5c-11eb-8a1a-24b340a34be3.png)
