@@ -31,7 +31,7 @@ Down below you can see the RollOff window accompanied with numbers on all points
 **9.** Here you see all rolls. Whenever a roll is suffixed by a number in square brackets (e.g. [2] ) then that means that it was not this person's first roll. 2 means that this was his second roll, 3 means third etc.  
 **10.** With this checkbox enabled the RollOff window will close automatically once you press "Start" (number 2)  
 
-![Master Looter UI](https://user-images.githubusercontent.com/4224975/112051721-977c0a80-8b52-11eb-8c56-b4517a3aa216.png)
+![Master Looter UI](https://user-images.githubusercontent.com/4224975/112058368-cdbd8800-8b5a-11eb-9515-49363aedcbb4.png)
 
 ## What do my raiders see when I roll out an item?
 The first thing your raiders are greeted with is a raid warning or party message:  
