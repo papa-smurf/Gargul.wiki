@@ -6,4 +6,9 @@ _**/gl config**_
 _**/gl se**_  
 _**/gl co**_  
   
+
 ![Loot Announce Settings](https://user-images.githubusercontent.com/4224975/112045599-52a0a580-8b4b-11eb-9b2c-4dc1db35e722.png)
+
+You can completely disable this feature by unchecking the "Announce loot to chat" option. You can also define the minimum required quality for items to be announced in chat through the "Minimum announce quality" setting.
+
+Last but not least you can opt out of posting who soft-reserved what to the chat by unchecking the "Include soft reserves in loot announcement" setting.
