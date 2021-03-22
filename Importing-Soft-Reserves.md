@@ -1,6 +1,7 @@
 At the time of writing Gargul only supports the importing of soft-reserves made via [https://softres.it/](https://softres.it/)
 
 Open your soft-reserve page and click the "Copy Weakaura Data" button:
+
 ![Copy Weakaura Data](https://user-images.githubusercontent.com/4224975/112041292-84fbd400-8b46-11eb-8dab-ed8ffa876a64.png)
 
 To import your soft-reserves in Gargul you can use any of the following slash commands:
