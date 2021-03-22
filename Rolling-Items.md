@@ -29,5 +29,6 @@ Down below you can see the RollOff window accompanied with numbers on all points
 **7.** After your raiders have rolled you can select one of the rolls in the roll window (number 8) and click this button to award the item
 **8.** This is the window that holds all of the rolls that came in while the RollOff was in progress  
 **9.** Here you see all rolls. Whenever a roll is suffixed by a number in square brackets (e.g. [2] ) then that means that it was not this person's first roll. 2 means that this was his second roll, 3 means third etc.  
+**10.** With this checkbox enabled the RollOff window will close automatically once you press "Start" (number 2)
   
 ![Master Looter UI](https://user-images.githubusercontent.com/4224975/112051721-977c0a80-8b52-11eb-8c56-b4517a3aa216.png)
