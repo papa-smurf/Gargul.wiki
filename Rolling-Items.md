@@ -17,7 +17,7 @@ You can use one of the following slash commands:
 **3. Drag & Drop or type item into item box**  
 The last option is to drag and drop an item into the masterloot window's item editbox or type it there directly (number 1 in the image below)
 
-## The masterloot (aka RollOff window) explained
+## The masterloot (aka RollOff) window explained
 Down below you can see the RollOff window accompanied with numbers on all points of interests. Here's a list of what's what:  
   
 **1.** This edit box holds the itemlink of the item you're rolling off. The icon to the left of it is updated automatically  
