@@ -24,4 +24,8 @@ _**21666 > Priest, Druid > Paladin**_
 
 Meaning that you can either use an (exact!) name or id (found on wowhead.com for example) to refer to items. You can use the greater-than sign to differentiate between priority levels and a comma for equal priority e.g.:  
   
-**_[item id or name] > [first priority, equal priority] > [second priority] > etc_**
+**_[item id or name] > [first priority, equal priority] > [second priority] > etc_**  
+
+Here's what the examples above regarding **_Sartura's Might_** would look like:  
+  
+![Example loot prio tooltip](https://user-images.githubusercontent.com/4224975/112231320-ccfa2400-8c36-11eb-9b61-1a9ea24a2c0c.png)
