@@ -13,4 +13,8 @@ Paste the softres.it contents in the large edit box you see before you:
 
 ![gl softreserves edit box](https://user-images.githubusercontent.com/4224975/112041748-081d2a00-8b47-11eb-9a1e-69ea6b9736b0.png)
 
-Now click the "Import button" and optionally the "Broadcast" button to share the soft-reserves with everyone in the raid who also has Gargul installed. The "Broadcast" functionality is only available to masterlooters*
+Now click the "Import button" and optionally the "Broadcast" button to share the soft-reserves with everyone in the raid who also has Gargul installed. The "Broadcast" functionality is only available to masterlooters*  
+  
+That's it! Your soft-reserves have been set up properly!  
+  
+If you want to remove your soft-reserves you can open the soft-reserve window at any time and click the "clear" button followed by the "import" button.
