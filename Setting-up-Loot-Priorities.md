@@ -1,4 +1,5 @@
-At the time of writing Gargul only supports one specific loot priority format. This is something that will most definitely change in the future, but for now it's quite limited.  
+## What can it do for me?
+
 
 ## How can I set up loot priorities?
 You can open the loot priority importer with one of the following commands:  
@@ -10,8 +11,15 @@ You can open the loot priority importer with one of the following commands:
   
 After which you're greeted by the following screen:
 
-![Loot Priority Window](https://user-images.githubusercontent.com/4224975/112185676-c0f36f80-8c00-11eb-9854-3ccc95ee5322.png)  
+![Loot Priority Window](https://user-images.githubusercontent.com/4224975/112230161-b4890a00-8c34-11eb-8a71-cc15c5c0ef47.png)  
   
+In here you can directly add or edit your desired loot priorities, or you can manage those elsewhere and just copy them in here from time to time or share them with the rest of your guild/raid.  
+  
+Loot priorities can be defined in one of two formats:  
 
+_**Harbinger of Doom  > Rogue > Warrior Tank > Melee DPS**_  
+_**23044  > Rogue > Warrior Tank > Melee DPS**_  
 
-17065 > Tank > Warrior dps, Feral, Retri
+Meaning that you can either use an (exact!) name or id (found on wowhead.com for example) to refer to items. You can use the greater-than sign to differentiate between levels of priority e.g.:  
+  
+**_[item id or name] > [first priority] > [second priority] > etc_**
