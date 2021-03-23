@@ -28,4 +28,7 @@ Meaning that you can either use an (exact!) name or id (found on wowhead.com for
 
 Here's what the examples above regarding **_Sartura's Might_** would look like:  
   
-![Example loot prio tooltip](https://user-images.githubusercontent.com/4224975/112231320-ccfa2400-8c36-11eb-9b61-1a9ea24a2c0c.png)
+![Example loot prio tooltip](https://user-images.githubusercontent.com/4224975/112231320-ccfa2400-8c36-11eb-9b61-1a9ea24a2c0c.png)  
+  
+## How can I share loot priorities?
+As of now there's no direct way to share these priorities in-game, because every guild or raid will have their own loot priority lists or might even go without them. The easiest way to share these priorities is to either manage them externally in a shared document, or copy the data in **_/gl lootpriority_** and share them with anyone you'd like directly.
