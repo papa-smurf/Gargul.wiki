@@ -1,5 +1,5 @@
 ## What can it do for me?
-
+If set up correctly, loot priorities will be displayed on an item's tooltip and be used as a default value of the [item box (number 1)](https://github.com/papa-smurf/Gargul/wiki/Rolling-Items#the-masterloot-aka-rolloff-window-explained) edit box, allowing you to quickly check and share loot priorities without having to ever leave your game.
 
 ## How can I set up loot priorities?
 You can open the loot priority editor with one of the following commands:  
@@ -11,15 +11,15 @@ You can open the loot priority editor with one of the following commands:
   
 After which you're greeted by the following screen:
 
-![Loot Priority Window](https://user-images.githubusercontent.com/4224975/112230161-b4890a00-8c34-11eb-8a71-cc15c5c0ef47.png)  
+![Loot Priority Window](https://user-images.githubusercontent.com/4224975/112230749-b0112100-8c35-11eb-951d-c96249278f16.png)  
   
 In here you can directly add or edit your desired loot priorities, or you can manage those elsewhere and just copy them in here from time to time or share them with the rest of your guild/raid.  
   
 Loot priorities can be defined in one of two formats:  
 
-_**Harbinger of Doom  > Rogue > Warrior Tank > Melee DPS**_  
-_**23044  > Rogue > Warrior Tank > Melee DPS**_  
+_**Sartura's Might > Priest, Druid > Paladin**_  
+_**21666 > Priest, Druid > Paladin**_  
 
-Meaning that you can either use an (exact!) name or id (found on wowhead.com for example) to refer to items. You can use the greater-than sign to differentiate between levels of priority e.g.:  
+Meaning that you can either use an (exact!) name or id (found on wowhead.com for example) to refer to items. You can use the greater-than sign to differentiate between priority levels and a comma for equal priority e.g.:  
   
-**_[item id or name] > [first priority] > [second priority] > etc_**
+**_[item id or name] > [first priority, equal priority] > [second priority] > etc_**
