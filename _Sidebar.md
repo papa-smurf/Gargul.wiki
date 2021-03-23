@@ -1,1 +1,1 @@
-[![Gargul is thirsty](https://user-images.githubusercontent.com/4224975/112044250-dd80a080-8b49-11eb-9f29-69c0f8493719.jpg)](https://paypal.me/kevinodk)
+![Gargul is Thirsty](https://user-images.githubusercontent.com/4224975/112181468-c353ca80-8bfc-11eb-95e8-2653f0fce00f.gif)
