@@ -6,6 +6,8 @@ Setting up PackMules is relatively straight forward. You can give items of quali
 **_/gl packmule_**  
 **_/gl pm_**  
   
+After which you're greeted by the following screen:  
+
 ![PackMule Settings Window](https://user-images.githubusercontent.com/4224975/112068342-fe58ee00-8b69-11eb-8289-cbd3ba48ef8b.png)  
   
 As stated, PackMules will only be taken into account when you're in a raid and are the masterlooter, and the rule you've set up applies to the loot that dropped.  
