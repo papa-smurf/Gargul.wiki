@@ -1,5 +1,5 @@
 ## What can it do for me?
-If set up correctly, loot priorities will be displayed on an item's tooltip and will be used as a default value of the [item box (see number 1)](https://github.com/papa-smurf/Gargul/wiki/Rolling-Items#the-masterloot-aka-rolloff-window-explained), allowing you to quickly check and share loot priorities without having to ever leave your game. Here's an example of what the tooltip would look like:  
+If set up correctly, loot priorities will be displayed on an item's tooltip and will be used as a default value of the [item box (see number 1)](https://github.com/papa-smurf/Gargul/wiki/Rolling-Items#the-masterloot-aka-rolloff-window-explained), allowing you to quickly check and share loot priorities without having to ever leave your game. Here's an example of what a tooltip could look like:  
   
 ![Loot priority on tooltip](https://user-images.githubusercontent.com/4224975/112231233-9b815880-8c36-11eb-966a-4d059445291c.png)
 
