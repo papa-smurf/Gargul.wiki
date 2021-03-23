@@ -1,1 +1,1 @@
-![Gargul is Thirsty](https://user-images.githubusercontent.com/4224975/112181468-c353ca80-8bfc-11eb-95e8-2653f0fce00f.gif)
+![Gargul is Thirsty](https://user-images.githubusercontent.com/4224975/112181967-2cd3d900-8bfd-11eb-9bb3-ea89a62e8add.gif)
