@@ -1,5 +1,5 @@
 ## What can it do for me?
-If set up correctly, loot priorities will be displayed on an item's tooltip and be used as a default value of the [item box (number 1)](https://github.com/papa-smurf/Gargul/wiki/Rolling-Items#the-masterloot-aka-rolloff-window-explained) edit box, allowing you to quickly check and share loot priorities without having to ever leave your game.
+If set up correctly, loot priorities will be displayed on an item's tooltip and will be used as a default value of the [item box (number 1)](https://github.com/papa-smurf/Gargul/wiki/Rolling-Items#the-masterloot-aka-rolloff-window-explained) edit box, allowing you to quickly check and share loot priorities without having to ever leave your game.
 
 ## How can I set up loot priorities?
 You can open the loot priority editor with one of the following commands:  
