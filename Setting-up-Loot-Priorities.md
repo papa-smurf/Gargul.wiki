@@ -2,7 +2,7 @@
 
 
 ## How can I set up loot priorities?
-You can open the loot priority importer with one of the following commands:  
+You can open the loot priority editor with one of the following commands:  
   
 **_/gl lootpriority_**  
 **_/gl priority_**  
