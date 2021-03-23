@@ -6,10 +6,10 @@
 [Setting up Item Priorities](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities)  
 
 ## Raid Leading  
-Sorting Groups  
-Checking Buffs  
-Checking Items  
+Sorting Groups (WIP)  
+Checking Buffs (WIP)  
+Checking Items (WIP)  
 
 ## Miscellaneous  
-Checking addon versions  
-Settings
+Checking addon versions (WIP)  
+Settings (WIP)
