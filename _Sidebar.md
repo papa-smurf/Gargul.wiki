@@ -1,1 +1,1 @@
-![Gargul is Thirsty](https://user-images.githubusercontent.com/4224975/112181967-2cd3d900-8bfd-11eb-9bb3-ea89a62e8add.gif)
+[![Gargul is thirsty](https://user-images.githubusercontent.com/4224975/112181967-2cd3d900-8bfd-11eb-9bb3-ea89a62e8add.gif)](https://www.paypal.com/donate?business=k.opdenkamp%40gmail.com&item_name=Gargul&currency_code=EUR)
