@@ -25,3 +25,19 @@ You can post your group roster in the large edit box. The roster has to be provi
 **_8:Player1,Player2,Player3,Player4,Player5_**  
 **_9:Tank1,Tank2,Tank3,Tank4,Tank5_**  
   
+The number in front of the players (e.g. "2:") refers to the group number (group 2 in this case). Group 9 is hard-reserved for main tanks, which we'll cover in a bit.  
+
+After you've provided the roster you can click the "Apply" button to start sorting the groups. Keep in mind that there are a couple requirements for this functionality:  
+  
+**1.** You need to be in a raid  
+**2.** You need to have a lead or assist role  
+**3.** Everyone must be out of combat  
+**4.** There can't be anyone in the raid who's not in the roster  
+  
+If one of these conditions isn't met then you'll get a message specifying what went wrong. If all went well then Gargul will start sorting the groups, greeting you with this message when it starts:  
+  
+![](https://user-images.githubusercontent.com/4224975/112758390-76059d80-8fee-11eb-84c5-3c9e96f211d7.png)  
+  
+Sorting the groups might take a little bit, since there has to be a delay between moving players around or you might end up freezing people's screens. When the group sorting is done you will again get a message from Gargul:  
+  
+![](https://user-images.githubusercontent.com/4224975/112758435-aea57700-8fee-11eb-8f61-a401a9d3dd8d.png)
