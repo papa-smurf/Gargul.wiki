@@ -6,7 +6,7 @@
 [Setting up Item Priorities](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities)  
 
 ## Raid Leading  
-Sort Groups / Tanks (WIP)  
+[Sort Groups & Tanks](https://github.com/papa-smurf/Gargul/wiki/Sort-Groups-&-Tanks)  
 Check Who's Missing (WIP)  
 Checking Buffs (WIP)  
 Checking Items (WIP)  
