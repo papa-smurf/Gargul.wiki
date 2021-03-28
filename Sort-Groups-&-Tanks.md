@@ -34,10 +34,27 @@ After you've provided the roster you can click the "Apply" button to start sorti
 **3.** Everyone must be out of combat  
 **4.** There can't be anyone in the raid who's not in the roster  
   
-If one of these conditions isn't met then you'll get a message specifying what went wrong. If all went well then Gargul will start sorting the groups, greeting you with this message when it starts:  
+If one of these conditions isn't met then you'll get a message specifying what went wrong. If all went well then Gargul will start sorting the groups:  
   
 ![](https://user-images.githubusercontent.com/4224975/112758390-76059d80-8fee-11eb-84c5-3c9e96f211d7.png)  
   
-Sorting the groups might take a little bit, since there has to be a delay between moving players around or you might end up freezing people's screens. When the group sorting is done you will again get a message from Gargul:  
+Sorting the groups might take a little bit, since there has to be a delay between moving players around or you might end up freezing people's screens (especially those who have full-ui overhauls like ElvUI/TukUI). When the group sorting is done you will again get a message from Gargul:  
   
-![](https://user-images.githubusercontent.com/4224975/112758435-aea57700-8fee-11eb-8f61-a401a9d3dd8d.png)
+![](https://user-images.githubusercontent.com/4224975/112758435-aea57700-8fee-11eb-8f61-a401a9d3dd8d.png)  
+  
+## Setting up tanks
+At any point after poster the group roster, even before "Applying" the roster, you can click the "Assign Tanks" button to assign all of your tanks. There are a couple things to keep in mind here:  
+  
+**1.** This button will not demote tanks, that's handled by the "Apply" button  
+**2.** If you want to assign more than two tanks you have to click the button multiple times (this is due to addon limitations)  
+  
+After all tanks have been set you will be greeted with:  
+  
+![](https://user-images.githubusercontent.com/4224975/112758856-ae0de000-8ff0-11eb-821c-118ba0b01dae.png)  
+  
+## Managing rosters
+Manually typing your rosters in the required format can be quite a hassle, is not particularly intuitive and it's not really user-friendly enough to share with your raid leaders or other guild members who might want to have a say in the roster.  
+  
+Personally we use a shared google sheet where we add all players who are in the raid and then make groups from there. This sheet automatically outputs all of our rosters to the required format so we can easily copy/paste and "Apply" them during the raid. Feel free to make a copy of the following sheet, or use it as a source of inspiration to make your own:  
+  
+[https://docs.google.com/spreadsheets/d/1atqClMTo8qUeBuXTsquB5FxaKhyCQbcFRVGZjv9PJc8](https://docs.google.com/spreadsheets/d/1atqClMTo8qUeBuXTsquB5FxaKhyCQbcFRVGZjv9PJc8/edit?usp=sharing)
