@@ -25,7 +25,7 @@ You can post your group roster in the large edit box. The roster has to be provi
 **_8:Player1,Player2,Player3,Player4,Player5_**  
 **_9:Tank1,Tank2,Tank3,Tank4,Tank5_**  
   
-The number in front of the players (e.g. "2:") refers to the group number (group 2 in this case). Group 9 is hard-reserved for main tanks, which we'll cover in a bit. This format might seem like a hassle at first, but we'll provide some quality of life tools further down!  
+The number in front of the players (e.g. "**2:**") refers to the group number (group 2 in this case). Group 9 is hard-reserved for main tanks, which we'll cover in a bit. This format might seem like a hassle at first, but we'll provide some quality of life tools further down!  
 
 After you've provided the roster you can click the "Apply" button to start sorting the groups. Keep in mind that there are a couple requirements for this functionality:  
   
