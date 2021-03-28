@@ -12,3 +12,16 @@ _**/gl gr**_
 After which you're greeted by the following screen:  
 
 ![](https://user-images.githubusercontent.com/4224975/112757633-e4e0f780-8fea-11eb-882b-01863359a20c.png)
+  
+You can post your group roster in the large edit box. The roster has to be provided in the following format:  
+  
+**_1:Player1,Player2,Player3,Player4,Player5_**  
+**_2:Player1,Player2,Player3,Player4,Player5_**  
+**_3:Player1,Player2,Player3,Player4,Player5_**  
+**_4:Player1,Player2,Player3,Player4,Player5_**  
+**_5:Player1,Player2,Player3,Player4,Player5_**  
+**_6:Player1,Player2,Player3,Player4,Player5_**  
+**_7:Player1,Player2,Player3,Player4,Player5_**  
+**_8:Player1,Player2,Player3,Player4,Player5_**  
+**_9:Tank1,Tank2,Tank3,Tank4,Tank5_**  
+  
