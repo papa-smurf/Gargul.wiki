@@ -17,4 +17,4 @@ _**/gl pr**_
   
 After pasting the loot priority data in the import window make sure to click the "Import" button before you close it. Loot priority data will now be shown on all items!  
 
-If you want to set up loot priorities manually (e.g. without the use of thatsmybis) then check out the loot priority docs [here](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities).
+If you want to set up loot priorities manually (e.g. without the use of thatsmybis) or want to know more about the priority format then check out the loot priority docs [here](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities).
