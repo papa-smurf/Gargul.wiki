@@ -1,6 +1,6 @@
 Gargul allows you to add loot priority details to the tooltips of items:  
 
-![Wishlist Tooltip]()
+![Loot priority on tooltip](https://user-images.githubusercontent.com/4224975/112231233-9b815880-8c36-11eb-966a-4d059445291c.png)
 
 In order to set this up you first need to export and copy the data from [thatsmybis.com](https://thatsmybis.com) by logging in and navigating to _**Guild**_ > _**Export**_ in the main navigation (make sure you have the required / officer privileges, contact your GM if unsure).
 
@@ -15,6 +15,6 @@ _**/gl priority**_
 _**/gl lo**_  
 _**/gl pr**_  
   
-After pasting the loot priority data in the import window make sure to click the "Import" button before you close it.  
+After pasting the loot priority data in the import window make sure to click the "Import" button before you close it. Loot priority data will now be shown on all items!  
 
-Loot priority data will now be shown on all items!
+If you want to set up loot priorities manually (e.g. without the use of thatsmybis) then check out the loot priority docs [here](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities).
