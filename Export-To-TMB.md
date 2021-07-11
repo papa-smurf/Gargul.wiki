@@ -1,4 +1,4 @@
-In order to export all of the received loot to a format that can be used with TMB you must open the export window using on of the following commands:  
+In order to export all of the received loot to a format that can be used with TMB you must open the export window using one of the following commands:  
   
 _**/gl export**_  
 _**/gl ex**_  
