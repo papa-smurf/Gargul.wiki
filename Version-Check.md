@@ -6,3 +6,4 @@ _**/gl ve**_
 
 The output looks as follows:  
 
+![Check Version Output](https://user-images.githubusercontent.com/4224975/125201217-66912400-e26e-11eb-9517-4efbf282f90f.png)
