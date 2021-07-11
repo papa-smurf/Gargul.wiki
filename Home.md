@@ -1,9 +1,13 @@
 ## Master Looting
-[Importing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)  
+### General
 [Announcing Loot in Chat](https://github.com/papa-smurf/Gargul/wiki/Announcing-Loot-in-Chat)  
 [Rolling Items](https://github.com/papa-smurf/Gargul/wiki/Rolling-Items)  
 [Setting up PackMules](https://github.com/papa-smurf/Gargul/wiki/Setting-up-PackMules)  
 [Setting up Item Priorities](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities)  
+
+### Soft-Reserves (softres.it)
+[Importing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)  
+[Clearing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Clear-Soft-Reserves)  
 
 ## Raid Leading  
 [Sort Groups & Tanks](https://github.com/papa-smurf/Gargul/wiki/Sort-Groups-&-Tanks)  
