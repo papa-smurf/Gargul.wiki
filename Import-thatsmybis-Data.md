@@ -13,3 +13,7 @@ and click the "WishLists ( /gl wl )" button. Make sure to select everything (use
 
 _**/gl import**_  
 _**/gl im**_  
+  
+After pasting the wishlist data in the import window make sure to click the "Import" button before you close it.  
+
+Wishlist data will now be shown on all items. Keep in mind that you will only see names of those who are actually in your raid at the moment!
