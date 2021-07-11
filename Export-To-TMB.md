@@ -9,7 +9,7 @@ The exported contents are automatically selected, meaning you only have to copy 
 
 ![TMB Import Loot Button](https://user-images.githubusercontent.com/4224975/125206808-618d9e00-e289-11eb-95fe-696d3ad83549.png)
 
-Then paste the contents of the export in the giant textbox that appeared and click the "Load Data" button:  
+Then paste ( ctrl + v ) the contents of the export in the giant textbox that appeared and click the "Load Data" button:  
 
 ![TMB Loot Data Button](https://user-images.githubusercontent.com/4224975/125206834-7a964f00-e289-11eb-80e4-fee705baf83a.png)  
 
