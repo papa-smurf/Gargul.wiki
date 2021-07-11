@@ -11,4 +11,8 @@ The exported contents are automatically selected, meaning you only have to copy 
 
 Then paste the contents of the export in the giant textbox that appeared and click the "Load Data" button:  
 
-![TMB Loot Data Button](https://user-images.githubusercontent.com/4224975/125206834-7a964f00-e289-11eb-80e4-fee705baf83a.png)
+![TMB Loot Data Button](https://user-images.githubusercontent.com/4224975/125206834-7a964f00-e289-11eb-80e4-fee705baf83a.png)  
+
+Make sure you double check all items and dates before finally clicking the "Submit" button at the bottom of the page. This last step is important because not clicking this buttons means that nothing is actually imported!  
+
+![TMB Submit Button](https://user-images.githubusercontent.com/4224975/125206884-b3362880-e289-11eb-8863-bf3b0222c268.png)
