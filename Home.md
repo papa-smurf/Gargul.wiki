@@ -6,7 +6,7 @@
 [Setting up Loot Priorities](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities)  
 
 ### That's My BIS (thatsmybis.com)
-[Importing Data](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)  
+[Importing Wishlists (for tooltips)](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Wishlists)  
 [Clearing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Clear-Soft-Reserves)  
 
 ### Soft-Reserves (softres.it)
