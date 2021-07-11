@@ -16,5 +16,5 @@ Checking Buffs (WIP)
 Checking Items (WIP)  
 
 ## Miscellaneous  
-Checking addon versions (WIP)  
+[Version Check](https://github.com/papa-smurf/Gargul/wiki/Version-Check)  
 [Settings](https://github.com/papa-smurf/Gargul/wiki/Settings)  
