@@ -23,8 +23,8 @@ Example:
 
 ## Items that require rolling
 
-If two or more raiders have the same prio on an item you might want to have them roll for it. If that's the case you can hold the _**Alt**_ button and _**Left Click**_ an item, either in your inventory or in the loot window of whatever you killed. You will be greeted by the masterloot window:  
-
+If two or more raiders have the same prio on an item you might want to let them roll for it. If that's the case you can hold the _**Alt**_ button and _**Left Click**_ an item, either in your inventory or in the loot window of whatever you killed. You will be greeted by the masterloot window:  
+  
 ![Award Window](https://user-images.githubusercontent.com/4224975/125206474-d069f780-e287-11eb-975f-f3a5ed2bebbb.png)  
 
 A full explanation about this window is provided [here](https://github.com/papa-smurf/Gargul/wiki/Rolling-Items). The most important thing to note here is that it's absolutely necessary to "Award" the item after the rolling is over by select a player and clicking the "Award" button. If this step is forgotten then the item will not show up in the TMB export command discussed [here](https://github.com/papa-smurf/Gargul/wiki/Export-To-TMB).
