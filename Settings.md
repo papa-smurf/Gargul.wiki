@@ -1,4 +1,5 @@
 Gargul comes with a couple of basic settings which can be accessed using one of the following slash commands:  
+
 _**/gl settings**_  
 _**/gl config**_  
 _**/gl se**_  
