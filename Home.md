@@ -9,7 +9,7 @@
 [Importing Wishlists](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Wishlists)  
 [Importing Loot Priorities](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Loot-Priorities)  
 [Awarding Items](https://github.com/papa-smurf/Gargul/wiki/Awarding-Items)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Awarding items that don't require rolling](https://github.com/papa-smurf/Gargul/wiki/Assigning-or-Awarding-Items#awarding-items-that-dont-need-to-be-rolled-for)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Awarding items that don't require rolling](https://github.com/papa-smurf/Gargul/wiki/Awarding-Items#awarding-items-that-dont-need-to-be-rolled-for)  
 [Export to TMB](https://github.com/papa-smurf/Gargul/wiki/Export-To-TMB)  
 
 ### Soft-Reserves (softres.it)
