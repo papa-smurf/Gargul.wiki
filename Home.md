@@ -6,12 +6,12 @@
 [Setting up Loot Priorities](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities)  
 
 ### That's My BIS (thatsmybis.com)
-[Importing Wishlists](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Wishlists)  
-[Importing Loot Priorities](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Loot-Priorities)  
-[Awarding Items](https://github.com/papa-smurf/Gargul/wiki/Awarding-Items)  
+Step 1 (optional): [Importing Wishlists](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Wishlists)  
+Step 2 (optional): [Importing Loot Priorities](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Loot-Priorities)  
+Step 3: [Awarding Items](https://github.com/papa-smurf/Gargul/wiki/Awarding-Items)  
 &nbsp;&nbsp;&nbsp;&nbsp;[- Awarding items that DON'T require rolling](https://github.com/papa-smurf/Gargul/wiki/Awarding-Items#awarding-items-that-dont-need-to-be-rolled-for)  
 &nbsp;&nbsp;&nbsp;&nbsp;[- Awarding items that DO require rolling](https://github.com/papa-smurf/Gargul/wiki/Awarding-Items#items-that-require-rolling)  
-[Export to TMB](https://github.com/papa-smurf/Gargul/wiki/Export-To-TMB)  
+Step 4: [Export to TMB](https://github.com/papa-smurf/Gargul/wiki/Export-To-TMB)  
 
 ### Soft-Reserves (softres.it)
 [Importing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)  
