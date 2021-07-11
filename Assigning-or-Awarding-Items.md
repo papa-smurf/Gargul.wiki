@@ -9,7 +9,7 @@ You can also manually open this window by typing on of these slash commands:
 _**/gl award**_  
 _**/gl a**_
 
-After selecting a player, clicking the "Award" button and confirming the dialogue box your item received list will be updated and can be exported to TMB for a hassle-free import of raid loot, more on that [here](https://github.com/papa-smurf/Gargul/wiki/Export-To-TMB).  
+After selecting a player, clicking the "Award" button and after confirming the dialogue box your item received list will be updated and can be exported to TMB for a hassle-free import of raid loot, more on that [here](https://github.com/papa-smurf/Gargul/wiki/Export-To-TMB).  
 
 If you want to award an item entirely without the UI then you can also type  
 
