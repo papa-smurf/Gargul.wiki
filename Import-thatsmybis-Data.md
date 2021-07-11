@@ -9,4 +9,7 @@ Scroll down to the _**Gargul**_ section
 
 ![Gargul Section](https://user-images.githubusercontent.com/4224975/125201637-4bbfaf00-e270-11eb-935c-c79f90cb1ff2.png)
 
-and click the "WishLists ( /gl wl )" button
+and click the "WishLists ( /gl wl )" button. Make sure to select everything (use ctrl+a just to be sure), copy the data and paste it in the Gargul import window, that you can conjure up by using one of the following slash commands:  
+
+_**/gl import**_  
+_**/gl im**_  
