@@ -1,6 +1,6 @@
 Gargul allows you to add wishlist details to the tooltips of items:  
 
-![Wishlist Tooltip]()
+![Wishlist Tooltip](https://user-images.githubusercontent.com/4224975/125205939-d01c2d00-e284-11eb-8f80-4148e40f8431.png)
 
 In order to set this up you first need to export and copy the data from [thatsmybis.com](https://thatsmybis.com) by logging in and navigating to _**Guild**_ > _**Export**_ in the main navigation (make sure you have the required / officer privileges, contact your GM if unsure).
 
