@@ -1,4 +1,4 @@
-Assigning or awarding items is necessary if you want to be able to export received items to TMB for example.  
+Assigning / awarding items is necessary if you want to be able to export received items to TMB for example.  
 
 You can award items using the UI or by using a slash command. The UI is probably the easiest: hold the _**Alt**_ and _**Shift**_ buttons and _**Left Click**_ and item, either in your inventory or in the loot window of whatever you killed. You will be greeted by the award window:  
 
