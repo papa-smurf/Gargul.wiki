@@ -3,7 +3,7 @@
 [Announcing Loot in Chat](https://github.com/papa-smurf/Gargul/wiki/Announcing-Loot-in-Chat)  
 [Rolling Items](https://github.com/papa-smurf/Gargul/wiki/Rolling-Items)  
 [Setting up PackMules](https://github.com/papa-smurf/Gargul/wiki/Setting-up-PackMules)  
-[Setting up Item Priorities](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities)  
+[Setting up Loot Priorities](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities)  
 
 ### Soft-Reserves (softres.it)
 [Importing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)  
