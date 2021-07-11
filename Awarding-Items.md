@@ -20,3 +20,5 @@ _**/gl award [playerName] [itemLink]**_
 Example:  
 
 ![Award Command Example](https://user-images.githubusercontent.com/4224975/125202784-719b8280-e275-11eb-9c24-aa53ca73fe4b.png)
+
+## Items that require rolling
