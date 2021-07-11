@@ -1,4 +1,3 @@
-## Importing Wishlists
 Gargul allows you to add wishlist details to the tooltips of items:  
 
 ![Wishlist Tooltip]()
