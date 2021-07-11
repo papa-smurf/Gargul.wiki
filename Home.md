@@ -5,6 +5,10 @@
 [Setting up PackMules](https://github.com/papa-smurf/Gargul/wiki/Setting-up-PackMules)  
 [Setting up Loot Priorities](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities)  
 
+### That's My BIS (thatsmybis.com)
+[Importing Data](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)  
+[Clearing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Clear-Soft-Reserves)  
+
 ### Soft-Reserves (softres.it)
 [Importing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)  
 [Clearing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Clear-Soft-Reserves)  
