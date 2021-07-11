@@ -17,4 +17,4 @@ Checking Items (WIP)
 
 ## Miscellaneous  
 Checking addon versions (WIP)  
-Settings (WIP)
+[Settings](https://github.com/papa-smurf/Gargul/wiki/Settings)  
