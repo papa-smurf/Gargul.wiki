@@ -8,7 +8,7 @@ In order to get these tooltips ingame you first need to export and copy the data
 
 Scroll down to the _**Gargul**_ section  
 
-![Gargul Section](https://user-images.githubusercontent.com/4224975/125201637-4bbfaf00-e270-11eb-935c-c79f90cb1ff2.png)
+![Gargul Section](https://user-images.githubusercontent.com/4224975/125293929-28eed280-e324-11eb-9e3f-a60ed900faa1.png)
 
 and click the "Loot Priority ( /gl lo )" button. Make sure to select everything (use ctrl+a just to be sure), copy the data and paste it in the Gargul loot priority window, that you can conjure up by using one of the following slash commands:  
 
