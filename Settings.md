@@ -5,4 +5,4 @@ _**/gl config**_
 _**/gl se**_  
 _**/gl co**_  
   
-Or pressing _**escape**_, clicking on Interface -> AddOns -> Gargul
+Or pressing _**escape**_, clicking on _**Interface**_ -> _**AddOns**_ -> _**Gargul**_
