@@ -1,4 +1,4 @@
-## For live support visit Discord
+### For live support visit Discord
 https://discord.gg/D3mDhYPVzf
 
 ## Master Looting
