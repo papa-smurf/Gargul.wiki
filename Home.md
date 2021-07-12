@@ -1,3 +1,6 @@
+# For live support visit Discord
+https://discord.gg/D3mDhYPVzf
+
 ## Master Looting
 ### General
 [Announcing Loot in Chat](https://github.com/papa-smurf/Gargul/wiki/Announcing-Loot-in-Chat)  
