@@ -4,7 +4,7 @@ If set up correctly, loot priorities will be displayed on an item's tooltip and 
 ![Loot priority on tooltip](https://user-images.githubusercontent.com/4224975/112231233-9b815880-8c36-11eb-966a-4d059445291c.png)
 
 ## How can I set up loot priorities?
-You can import loot priorities from That's My BIS (covered [here](https://github.com/papa-smurf/Gargul/wiki/Import-thatsmybis-Data)) or do it manually in the loot priority editor which you can open with one of the following commands:  
+You can import loot priorities from That's My BIS (covered [here](hhttps://github.com/papa-smurf/Gargul/wiki/Import-TMB-Loot-Priorities)) or do it manually in the loot priority editor which you can open with one of the following commands:  
   
 **_/gl lootpriority_**  
 **_/gl priority_**  
