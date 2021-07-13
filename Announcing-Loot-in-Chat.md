@@ -2,6 +2,7 @@
 By default Gargul posts loot drops with soft-reserves (if any) to the raid or party chat whenever the master looter loots a fresh corpse.
 
 This behavior can be altered in Gargul's settings which can be opened by one of the following slash commands:  
+_**/gl**_  
 _**/gl settings**_  
 _**/gl config**_  
 _**/gl se**_  
