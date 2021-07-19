@@ -18,7 +18,7 @@ Step 4: [Export to TMB](https://github.com/papa-smurf/Gargul/wiki/Export-To-TMB)
 
 ### Soft-Reserves (softres.it)
 [Importing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves)  
-[Clearing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Clear-Soft-Reserves)  
+[Clearing Soft-Reserves](https://github.com/papa-smurf/Gargul/wiki/Importing-Soft-Reserves#i-want-to-clear-my-soft-reserves)  
 
 ## Raid Leading  
 [Sort Groups & Tanks](https://github.com/papa-smurf/Gargul/wiki/Sort-Groups-&-Tanks)  
