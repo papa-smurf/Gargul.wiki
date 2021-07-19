@@ -9,8 +9,7 @@ https://discord.gg/D3mDhYPVzf
 [Setting up Loot Priorities](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities)  
 
 ### That's My BIS (thatsmybis.com)
-Step 1: [Importing Wishlists](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Wishlists) (optional)  
-Step 2: [Importing Loot Priorities](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Loot-Priorities) (optional)  
+Step 1: [Import TMB Data](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Data)  
 Step 3: [Awarding Items](https://github.com/papa-smurf/Gargul/wiki/Awarding-Items)  
 &nbsp;&nbsp;&nbsp;&nbsp;[- Awarding items that DON'T require rolling](https://github.com/papa-smurf/Gargul/wiki/Awarding-Items#awarding-items-that-dont-need-to-be-rolled-for)  
 &nbsp;&nbsp;&nbsp;&nbsp;[- Awarding items that DO require rolling](https://github.com/papa-smurf/Gargul/wiki/Awarding-Items#items-that-require-rolling)  
