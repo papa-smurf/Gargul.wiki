@@ -1,4 +1,4 @@
-Gargul allows you to add item character prio's, wishlist details and item priority notes to the tooltips of items (ignore the decimals, that's a custom thing we use!):  
+Gargul allows you to add item character prio's, wishlist details and item priority notes to the tooltips of items:  
 
 ![Wishlist Tooltip](https://user-images.githubusercontent.com/4224975/126130150-8f093543-6794-4b75-9920-6ece49b7906b.png)
 
