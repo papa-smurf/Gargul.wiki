@@ -17,4 +17,4 @@ Then paste ( ctrl+v ) the contents of the export in the giant textbox that appea
 
 Make sure you double check all items and dates before finally clicking the "Submit" button at the bottom of the page. This last step is important because not clicking this buttons means that nothing is actually imported!  
 
-![TMB Submit Button](https://user-images.githubusercontent.com/4224975/125206884-b3362880-e289-11eb-8863-bf3b0222c268.png)
+![TMB Submit Button](https://user-images.githubusercontent.com/4224975/125206884-b3362880-e289-11eb-8863-bf3b0222c268.png) 
