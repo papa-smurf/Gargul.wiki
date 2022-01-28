@@ -57,4 +57,4 @@ Manually typing your rosters in the required format can be quite a hassle, is no
   
 Personally we use a shared google sheet where we add all players who are in the raid and then make groups from there. This sheet automatically outputs all of our rosters to the required format so we can easily copy/paste and "Apply" them during the raid and provides auto-complete functionalities. Feel free to make a copy of the following sheet, or use it as a source of inspiration to make your own:  
   
-[https://docs.google.com/spreadsheets/d/1atqClMTo8qUeBuXTsquB5FxaKhyCQbcFRVGZjv9PJc8](https://docs.google.com/spreadsheets/d/1atqClMTo8qUeBuXTsquB5FxaKhyCQbcFRVGZjv9PJc8/edit?usp=sharing)
+[https://docs.google.com/spreadsheets/d/1atqClMTo8qUeBuXTsquB5FxaKhyCQbcFRVGZjv9PJc8](https://docs.google.com/spreadsheets/d/1atqClMTo8qUeBuXTsquB5FxaKhyCQbcFRVGZjv9PJc8/edit?usp=sharing) 
