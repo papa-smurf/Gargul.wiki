@@ -18,4 +18,4 @@ Now click the "Import" button and optionally the "Broadcast" button to share the
 That's it! Your soft-reserves have been set up properly!  
   
 ## I want to clear my soft-reserves!
-If you want to remove your soft-reserves you can open the soft-reserve window at any time and click the "clear" button followed by the "import" button.
+If you want to remove your soft-reserves you can open the soft-reserve window at any time and click the "clear" button followed by the "import" button. 
