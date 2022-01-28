@@ -16,4 +16,4 @@ _**/gl wl**_
   
 After pasting the TMB data in the import window make sure to click the "Import" button before you close it.  
 
-TMB data will now be shown on all items and will be announced when loot drops (assuming you're the master looter). Keep in mind that you will only see names of those who are actually in your raid at the moment unless specified otherwise in the [Settings](https://github.com/papa-smurf/Gargul/wiki/Settings)
+TMB data will now be shown on all items and will be announced when loot drops (assuming you're the master looter). Keep in mind that you will only see names of those who are actually in your raid at the moment unless specified otherwise in the [Settings](https://github.com/papa-smurf/Gargul/wiki/Settings) 
