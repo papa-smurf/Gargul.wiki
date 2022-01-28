@@ -6,4 +6,4 @@ _**/gl config**_
 _**/gl se**_  
 _**/gl co**_  
   
-Or pressing _**escape**_, clicking on _**Interface**_ -> _**AddOns**_ -> _**Gargul**_
+Or pressing _**escape**_, clicking on _**Interface**_ -> _**AddOns**_ -> _**Gargul**_ 
