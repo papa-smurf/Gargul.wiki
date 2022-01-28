@@ -6,4 +6,4 @@ In this section I assume that you have your loot priorities set up correctly on 
 
 In order to get these tooltips ingame you first need to export and copy the data from [thatsmybis.com](https://thatsmybis.com) and then import them into Gargul. You can find out how to do that in the [Import TMB Data](https://github.com/papa-smurf/Gargul/wiki/Import-TMB-Data) section.
 
-If you want to set up loot priorities manually (e.g. without the use of thatsmybis) or want to know more about the priority format then check out the loot priority docs [here](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities).
+If you want to set up loot priorities manually (e.g. without the use of thatsmybis) or want to know more about the priority format then check out the loot priority docs [here](https://github.com/papa-smurf/Gargul/wiki/Setting-up-Loot-Priorities). 
