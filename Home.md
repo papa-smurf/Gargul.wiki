@@ -28,4 +28,4 @@ Checking Items (WIP)
 
 ## Miscellaneous  
 [Version Check](https://github.com/papa-smurf/Gargul/wiki/Version-Check)  
-[Settings](https://github.com/papa-smurf/Gargul/wiki/Settings)  
+[Settings](https://github.com/papa-smurf/Gargul/wiki/Settings)
