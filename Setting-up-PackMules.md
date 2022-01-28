@@ -16,4 +16,4 @@ The three options up top are very important to be aware of:
   
 **1.** Enabled: The rules will only be applied if this box is checked  
 **2.** Persists after zone switch: PackMule is disabled by default after you as a masterlooter change to a different zone (e.g. you enter or leave an instance). If you check this box then PackMule will keep its enabled state even after moving between zones.  
-**3.** PackMule is disabled by default after you as a masterlooter reload (e.g. reload the UI or restart the game). If you check this box then PackMule will keep its enabled state even after reloading (use with caution!)
+**3.** PackMule is disabled by default after you as a masterlooter reload (e.g. reload the UI or restart the game). If you check this box then PackMule will keep its enabled state even after reloading (use with caution!) 
