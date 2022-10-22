@@ -17,5 +17,9 @@ Type `/gl tmb`, paste the ThatsMyBIS data in the input box using `ctrl+v`, click
 ### Where is this data shown?   
 ![image](https://user-images.githubusercontent.com/4224975/197345400-55cbbcd7-bf3d-45eb-a8de-e3b534d44957.png)   
 
+### Handing out items   
+## Without rolling
+`alt+shift+click` on an item, select the winner if it's not preselected, click `Award`, click `Yes`   
 
+![award](https://user-images.githubusercontent.com/4224975/197346295-265d15e2-141c-4e6c-be01-d4bc9f6c9309.gif)
 
