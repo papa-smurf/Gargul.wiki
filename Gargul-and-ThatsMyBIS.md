@@ -3,7 +3,7 @@ Before you can use ThatsMyBIS with Gargul, you first need to setup your guild, r
 
 ## Setting up Gargul
 ### Install Gargul
-Go to https://www.curseforge.com/wow/addons/gargul and install Gargul. No further configuration is required!   
+Go to https://www.curseforge.com/wow/addons/gargul and install Gargul. No further configuration required!   
 ### Export data from ThatsMyBIS   
 Go to `Guild` -> `Export Gargul` -> `Click to copy`   
 
