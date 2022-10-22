@@ -34,10 +34,8 @@ When your raid is over, type `/gl export`, select the correct date, select all (
 ![export](https://user-images.githubusercontent.com/4224975/197346900-cdb80f34-d9c1-4459-b53f-66f89067d5be.gif)   
 
 ### Import in ThatsMyBIS
-Head over to https://thatsmybis.com. Go to `Raids` -> `Assign Loot` -> `Import Loot From CSV` -> Paste in the input box (`ctrl+v`) and click `Load Data`   
+Head over to https://thatsmybis.com. Go to `Raids` -> `Assign Loot` -> `Import Loot From CSV` -> Paste in the input box (`ctrl+v`) and click `Load Data`. Scroll down, double check the data and click `Submit`.   
 
 ![importtmb](https://user-images.githubusercontent.com/4224975/197347118-0c9af52d-700c-4394-8035-f6b4e3d6874b.gif)
-
-Scroll down, double check the data and click `Submit`
 
 # That's it, your first successful raid with Gargul and ThatsMyBIS is complete!
