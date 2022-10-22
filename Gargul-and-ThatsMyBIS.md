@@ -12,4 +12,10 @@ Go to `Guild` -> `Export Gargul` -> `Click to copy`
 ### Import data into Gargul
 Type `/gl tmb`, paste the ThatsMyBIS data in the input box using `ctrl+v`, click `Import`, then click `Close`   
 
-![import](https://user-images.githubusercontent.com/4224975/197342997-ca044cfc-de23-4288-b675-04756a4dc550.gif)
+![import](https://user-images.githubusercontent.com/4224975/197342997-ca044cfc-de23-4288-b675-04756a4dc550.gif)   
+
+### Where is this data shown?   
+![image](https://user-images.githubusercontent.com/4224975/197345400-55cbbcd7-bf3d-45eb-a8de-e3b534d44957.png)   
+
+
+
