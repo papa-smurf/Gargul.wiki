@@ -28,11 +28,12 @@ Type `/gl tmb`, paste the ThatsMyBIS data in the input box using `ctrl+v`, click
 
 ![roll](https://user-images.githubusercontent.com/4224975/197346630-621697fa-7aa0-4437-a410-623bfbf38932.gif)   
 
-### End of the raid export/import
-When your raid is over, type `/gl export`, select the correct data, select all (`ctrl+a`) and copy (`ctrl+c`)   
+### End of the raid export
+When your raid is over, type `/gl export`, select the correct date, select all (`ctrl+a`) and copy (`ctrl+c`)   
 
 ![export](https://user-images.githubusercontent.com/4224975/197346900-cdb80f34-d9c1-4459-b53f-66f89067d5be.gif)   
 
+### Import in ThatsMyBIS
 Head over to https://thatsmybis.com. Go to `Raids` -> `Assign Loot` -> `Import Loot From CSV` -> Paste in the input box (`ctrl+v`) and click `Load Data`   
 
 ![importtmb](https://user-images.githubusercontent.com/4224975/197347118-0c9af52d-700c-4394-8035-f6b4e3d6874b.gif)
