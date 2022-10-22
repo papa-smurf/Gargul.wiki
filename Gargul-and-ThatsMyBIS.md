@@ -1,5 +1,5 @@
 ## Getting started
-Before you can use ThatsMyBIS with Gargul, you first need to setup your guild, raiders and wishlists/priolists on https://thatsmybis.com. Need help settings this up? Head on over to Lemmings' videos on youtube: https://www.youtube.com/watch?v=vOJuNdYs_2w
+Before you can use ThatsMyBIS with Gargul, you first need to setup your guild, raiders and wishlists/priolists on https://thatsmybis.com. Need help? Head on over to Lemmings' videos on youtube: https://www.youtube.com/watch?v=vOJuNdYs_2w
 
 ## Setting up Gargul
 ### Install Gargul
