@@ -1,6 +1,9 @@
 ### For live support visit Discord
 https://discord.gg/D3mDhYPVzf
 
+## Using Gargul with ThatsMyBIS
+[All you need](https://github.com/papa-smurf/Gargul/wiki/Gargul-and-ThatsMyBIS)  
+
 ## Master Looting
 ### General
 [Announcing Loot in Chat](https://github.com/papa-smurf/Gargul/wiki/Announcing-Loot-in-Chat)  
